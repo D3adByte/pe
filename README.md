@@ -1,5 +1,13 @@
 # PeSharp
 
+[![Build & Test](https://github.com/mrzaxaryan/pe/actions/workflows/build-and-test.yml/badge.svg)](https://github.com/mrzaxaryan/pe/actions/workflows/build-and-test.yml)
+[![NuGet](https://img.shields.io/nuget/v/PeSharp?style=flat-square&logo=nuget&color=004880)](https://www.nuget.org/packages/PeSharp)
+![.NET 10](https://img.shields.io/badge/.NET-10.0-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
+![License: MIT](https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge)
+![PE32](https://img.shields.io/badge/PE32-supported-green?style=for-the-badge)
+![PE32+](https://img.shields.io/badge/PE32+-supported-green?style=for-the-badge)
+
 A managed .NET library for parsing Windows Portable Executable (PE) files. Supports PE32 and PE32+ formats with lazy evaluation and memory-efficient file access.
 
 ## Features
@@ -103,6 +111,10 @@ using var pe = new PeFile(stream);
 ## Requirements
 
 - .NET 10.0 or later
+
+## Responsible Use
+
+See [RESPONSIBLE_USE.md](RESPONSIBLE_USE.md) for usage guidelines related to binary analysis and security research.
 
 ## License
 
